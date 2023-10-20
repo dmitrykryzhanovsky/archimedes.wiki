@@ -56,3 +56,8 @@ $$
 \frac{\cos \delta \sin \alpha}{\cos \delta \cos \alpha} = \frac{\sin \alpha}{\cos \alpha} = \frac{\cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon}{\cos b \cos l} = \tan \alpha \qquad (6)
 $$
 
+Таким образом, 
+
+$$
+\alpha = \arctan2 (\cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon, \cos b \cos l)
+$$
