@@ -8,7 +8,13 @@
 
 Запишем формулы перехода между декартовыми координатами и полярными:
 
-|kkk | kkkk|
+$$
+f(x)=
+\begin{cases}
+1/d_{ij} & \quad \text{when $d_{ij} \leq 160$}\\ 
+0 & \quad \text{otherwise}
+\end{cases}
+$$
 
 $x' = \cos \delta \cos \alpha$
 
