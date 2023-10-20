@@ -14,7 +14,7 @@ x' = \cos \delta \cos \alpha \\
 y' = \cos \delta \sin \alpha \\
 z' = \sin \delta
 \end{array}
-$$\eqno(1)
+$$\qquad(1)
 
 $$
 \begin{array}{c}
