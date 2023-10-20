@@ -18,9 +18,9 @@ $$
 
 $$
 \begin{array}{c}
-x = \cos b \cos l \\
+x = \cos b \cos l 
 
-y = \cos b \sin l \\
+y = \cos b \sin l 
 
 z = \sin b
 \end{array}
