@@ -47,23 +47,19 @@ $$
 Таким образом, широта $\delta$ в системе координат после поворота может быть определена из третьего уравнения формулы (4) как
 
 $$
-\begin{matrix*}[c]
-\delta & \arcsin & (-\cos b \sin l \sin \varepsilon + \sin b \cos \varepsilon), & \text {где} \delta \in [-\pi/2; +\pi/2] \& (5)
-\end{matrix*}
+\delta \quad = \quad \arcsin \quad (-\cos b \sin l \sin \varepsilon + \sin b \cos \varepsilon), \quad \text {где} \delta \in [-\pi/2; +\pi/2] \qquad (5)
 $$
 
 Долготу $\alpha$ можно определить из следующих соображений. Если поделить второе уравнение формулы (4) на первое, мы получим $\tan \alpha$:
 
 $$
-\begin{matrix*}[c]
-\frac{\cos \delta \sin \alpha}{\cos \delta \cos \alpha} & = & \frac{\sin \alpha}{\cos \alpha} & = & \frac{\cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon}{\cos b \cos l} & = & \tan \alpha \& (6)
-\end{matrix*}
+\frac{\cos \delta \sin \alpha}{\cos \delta \cos \alpha} \quad = quad \frac{\sin \alpha}{\cos \alpha} quad = quad \frac{\cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon}{\cos b \cos l} quad = quad \tan \alpha \qquad (6)
 $$
 
 Таким образом, 
 
 $$
-\alpha = \arctan2 \quad (\cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon, \quad \cos b \cos l) \qquad (7)
+\alpha \quad = \quad \arctan2 \quad (\cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon, \quad \cos b \cos l) \qquad (7)
 $$
 
 Здесь важно обратить внимание на следующий момент. В общем случае, если аргументы $y$ и $x$ функции $\arctan2 (y, x)$ – очень малые числа $\ll 1$, их отношение может быть существенно большим 0 и соответствовать какому-нибудь углу $\gg 0$. Однако в нашем случае в функцию $\arctan2$ в качестве $y$ и $x$ подставляются не сами значения катетов угла $\alpha$, а некие пропорциональные им величины, рассчитанные через синусы и косинусы долготы, широты и угла поворота. А так как синус и косинус – безразмерные величины, всегда принимающие значения на отрезке $[0; 1]$ (по абсолютному значению), мы можем считать,  что если в процессе машинных вычислений один или оба аргумента функции $\arctan2$ $y, x \ll 1$ (например, порядка $10^{-10}$ и меньше), то этот аргумент (или оба) равны 0, а угол $\alpha = 0, \pm \pi/2, \pi$ в зависимости от комбинации значений $y$ и $x$. 
