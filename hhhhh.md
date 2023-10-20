@@ -59,8 +59,8 @@ $$
 Таким образом, 
 
 $$
-\begin{matrix*}[l]
-\alpha = \arctan2 (\cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon, \cos b \cos l) \qquad (7)
+\begin{matrix*}[c]
+\alpha & = & \arctan2 & (\cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon, & \cos b \cos l) \& (7)
 \end{matrix*}
 $$
 
