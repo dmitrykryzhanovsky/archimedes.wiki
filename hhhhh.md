@@ -9,11 +9,11 @@
 Запишем формулы перехода между декартовыми координатами и полярными:
 
 $$
-\begin{equation}
+\begin{array}{c}
 x' = \cos \delta \cos \alpha \\
 y' = \cos \delta \sin \alpha \\
 z' = \sin \delta
-\end{equation}
+\end{array}
 $$
 
 $$
