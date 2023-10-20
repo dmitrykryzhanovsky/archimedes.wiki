@@ -9,22 +9,20 @@
 Запишем формулы перехода между декартовыми координатами и полярными:
 
 $$
-f(x)=
-\begin{cases}
-1/d_{ij} & \quad \text{when $d_{ij} \leq 160$}\\ 
-0 & \quad \text{otherwise}
-\end{cases}
+\begin{matrix}
+x' = \cos \delta \cos \alpha \\
+y' = \cos \delta \sin \alpha \\
+z' = \sin \delta
+\end{matrix}
 $$
 
-$x' = \cos \delta \cos \alpha$
-
-$y' = \cos \delta \sin \alpha$
-
-$z' = \sin \delta$ | $x = \cos b \cos l$
-
-$y = \cos b \sin l$
-
-$z = \sin b$
+$$
+\begin{matrix}
+x = \cos b \cos l \\
+y = \cos b \sin l \\
+z = \sin b
+\end{matrix}
+$$
 
 
 
