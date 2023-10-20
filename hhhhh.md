@@ -38,9 +38,13 @@ $$
 
 $$
 \begin{matrix*}[l]
-\cos \delta \cos \alpha & = & \cos b \cos l \\
+\cos \delta \cos \alpha & = & \cos b \cos l & (4) \\
 \cos \delta \sin \alpha & = & \cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon \\
 \sin \delta & = & -\cos b \sin l \sin \varepsilon + \sin b \cos \varepsilon
 \end{matrix*}
 $$
+
+Таким образом, широта $\delta$ в системе координат после поворота может быть определена из третьего уравнения формулы (4) как
+
+$\delta = \asin (-\cos b \sin l \sin \varepsilon + \sin b \cos \varepsilon)$
 
