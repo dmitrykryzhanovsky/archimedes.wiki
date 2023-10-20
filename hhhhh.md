@@ -9,6 +9,13 @@
 Запишем формулы перехода между декартовыми координатами и полярными:
 
 $$
+\begin{matrix*}[l]
+  -1 & 3 \\
+  2 & -4
+ \end{matrix*}
+$$
+
+$$
 \begin{array}{c}
 x' = \cos \delta \cos \alpha \\
 y' = \cos \delta \sin \alpha \\
