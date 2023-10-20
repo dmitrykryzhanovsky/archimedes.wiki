@@ -9,7 +9,7 @@
 Запишем формулы перехода между декартовыми координатами и полярными:
 
 $$
-x' = \cos \delta \cos \alpha \\
+$x' = \cos \delta \cos \alpha$
 
 y' = \cos \delta \sin \alpha \\
 
