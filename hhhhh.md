@@ -17,11 +17,11 @@ z' & = & \sin \delta
 $$
 
 $$
-\begin{array}{c}
-x = \cos b \cos l \\
-y = \cos b \sin l \\
-z = \sin b
-\end{array}
+\begin{matrix*}[l]
+x & = & \cos b \cos l \qquad (1) \\
+y & = & \cos b \sin l \\
+z & = & \sin b
+\end{matrix*}
 $$
 
 При повороте системы координат на угол $\varepsilon$ верны следующие соотношения:
