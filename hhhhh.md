@@ -10,7 +10,7 @@
 
 $$
 \begin{matrix*}[l]
-x' & = & \cos \delta \cos \alpha & (1) \\
+x' & = & \cos \delta \cos \alpha & \qquad (1) \\
 y' & = & \cos \delta \sin \alpha \\
 z' & = & \sin \delta
 \end{matrix*}
@@ -18,7 +18,7 @@ $$
 
 $$
 \begin{matrix*}[l]
-x & = & \cos b \cos l & (2) \\
+x & = & \cos b \cos l & \qquad (2) \\
 y & = & \cos b \sin l \\
 z & = & \sin b
 \end{matrix*}
@@ -28,7 +28,7 @@ $$
 
 $$
 \begin{matrix*}[l]
-x' & = & x & (3) \\
+x' & = & x & \qquad (3) \\
 y' & = & y \cos \varepsilon + z \sin \varepsilon \\
 z' & = & -y \sin \varepsilon + z \cos \varepsilon
 \end{matrix*}
@@ -38,7 +38,7 @@ $$
 
 $$
 \begin{matrix*}[l]
-\cos \delta \cos \alpha & = & \cos b \cos l & (4) \\
+\cos \delta \cos \alpha & = & \cos b \cos l & \qquad (4) \\
 \cos \delta \sin \alpha & = & \cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon \\
 \sin \delta & = & -\cos b \sin l \sin \varepsilon + \sin b \cos \varepsilon
 \end{matrix*}
