@@ -34,5 +34,13 @@ z' & = & -y \sin \varepsilon + z \cos \varepsilon
 \end{matrix*}
 $$
 
+Отсюда, подставляя выражения (1) и (2) в формулы (3), имеем:
 
+$$
+\begin{matrix*}[l]
+\cos \delta \cos \alpha & = & \cos b \cos l \\
+\cos \delta \sin \alpha & = & \cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon \\
+\sin \delta & = & -\cos b \sin l \sin \varepsilon + \sin b \cos \varepsilon
+\end{matrix*}
+$$
 
