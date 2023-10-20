@@ -9,5 +9,13 @@
 Запишем формулы перехода между декартовыми координатами и полярными:
 
 $$
-x' = \cos x
+x' = \cos \delta \cos \alpha
+y' = \cos \delta \sin \alpha
+z' = \sin \delta
+$$
+
+$$
+x = \cos b \cos l
+y = \cos b \sin l
+z = \sin b
 $$
