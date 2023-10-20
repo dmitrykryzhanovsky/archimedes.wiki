@@ -8,6 +8,8 @@
 
 Запишем формулы перехода между декартовыми координатами и полярными:
 
+kkk | kkkk
+
 $x' = \cos \delta \cos \alpha$
 
 $y' = \cos \delta \sin \alpha$
