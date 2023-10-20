@@ -12,10 +12,11 @@ $x' = \cos \delta \cos \alpha$
 
 $y' = \cos \delta \sin \alpha$
 
-$z' = \sin \delta$
-
-$x = \cos b \cos l$
+$z' = \sin \delta$|$x = \cos b \cos l$
 
 $y = \cos b \sin l$
 
 $z = \sin b$
+
+
+
