@@ -53,7 +53,7 @@ $$
 Долготу $\alpha$ можно определить из следующих соображений. Если поделить второе уравнение формулы (4) на первое, мы получим $\tan \alpha$:
 
 $$
-\frac{\cos \delta \sin \alpha}{\cos \delta \cos \alpha} \quad = quad \frac{\sin \alpha}{\cos \alpha} quad = quad \frac{\cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon}{\cos b \cos l} quad = quad \tan \alpha \qquad (6)
+\frac{\cos \delta \sin \alpha}{\cos \delta \cos \alpha} \quad = \quad \frac{\sin \alpha}{\cos \alpha} \quad = \quad \frac{\cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon}{\cos b \cos l} \quad = \quad \tan \alpha \qquad (6)
 $$
 
 Таким образом, 
