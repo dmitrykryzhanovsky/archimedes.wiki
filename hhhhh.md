@@ -50,5 +50,9 @@ $$
 \delta = \arcsin (-\cos b \sin l \sin \varepsilon + \sin b \cos \varepsilon),\text{ где } \delta \in [-\pi/2; +\pi/2]
 $$
 
+Долготу $\alpha$ можно определить из следующих соображений. Если поделить второе уравнение формулы (4) на первое, мы получим $\tan \alpha$:
 
+$$
+\dfrac{\cos \delta \sin \alpha}{\cos \delta \cos \alpha} = \dfrac{\sin \alpha}{\cos \alpha} = \dfrac{\cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon}{\cos b \cos l} = \tan \alpha
+$$
 
