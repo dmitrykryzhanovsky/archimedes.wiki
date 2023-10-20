@@ -29,7 +29,7 @@ $$
 $$
 \begin{matrix*}[l]
 x' & = & x & (3) \\
-y' & = & \text{        }y \cos \varepsilon + z \sin \varepsilon \\
+y' & = & y \cos \varepsilon + z \sin \varepsilon \\
 z' & = & -y \sin \varepsilon + z \cos \varepsilon
 \end{matrix*}
 $$
@@ -47,7 +47,7 @@ $$
 Таким образом, широта $\delta$ в системе координат после поворота может быть определена из третьего уравнения формулы (4) как
 
 $$
-\delta = \arcsin (-\cos b \sin l \sin \varepsilon + \sin b \cos \varepsilon),\text{  где  } \delta \in [-\pi/2; +\pi/2]
+\delta = \arcsin (-\cos b \sin l \sin \varepsilon + \sin b \cos \varepsilon),\text{ где } \delta \in [-\pi/2; +\pi/2]
 $$
 
 
