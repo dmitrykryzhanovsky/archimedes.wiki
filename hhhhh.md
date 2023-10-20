@@ -26,11 +26,11 @@ $$
 
 При повороте системы координат на угол $\varepsilon$ верны следующие соотношения:
 
-$$
+$$\eqno
 \begin{array}{c}
 x' = x \\
-y' = y\cos \varepsilon + z\sin \varepsilon
-z' = -y\sin \varepsilon + z\cos \varepsilon
+y' = y \cos \varepsilon + z \sin \varepsilon \\
+z' = -y \sin \varepsilon + z \cos \varepsilon
 \end{array}
 $$
 
