@@ -29,7 +29,7 @@ $$
 $$
 \begin{matrix*}[l]
 x' & = & x & (3) \\
-y' & = & \text{    }y \cos \varepsilon + z \sin \varepsilon \\
+y' & = & \text{        }y \cos \varepsilon + z \sin \varepsilon \\
 z' & = & -y \sin \varepsilon + z \cos \varepsilon
 \end{matrix*}
 $$
