@@ -47,7 +47,7 @@ $$
 Таким образом, широта $\delta$ в системе координат после поворота может быть определена из третьего уравнения формулы (4) как
 
 $$
-\delta = \arcsin (-\cos b \sin l \sin \varepsilon + \sin b \cos \varepsilon),\text{\qquad где}$\delta \in [-\pi/2; +\pi/2]$
+\delta = \arcsin (-\cos b \sin l \sin \varepsilon + \sin b \cos \varepsilon),\text{\quad где \quad} \delta \in [-\pi/2; +\pi/2]
 $$
 
 
