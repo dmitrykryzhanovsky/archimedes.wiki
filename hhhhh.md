@@ -47,12 +47,12 @@ $$
 Таким образом, широта $\delta$ в системе координат после поворота может быть определена из третьего уравнения формулы (4) как
 
 $$
-\delta = \arcsin (-\cos b \sin l \sin \varepsilon + \sin b \cos \varepsilon),\text{ где } \delta \in [-\pi/2; +\pi/2]
+\delta = \arcsin (-\cos b \sin l \sin \varepsilon + \sin b \cos \varepsilon),\text{ где } \delta \in [-\pi/2; +\pi/2] \qquad (5)
 $$
 
 Долготу $\alpha$ можно определить из следующих соображений. Если поделить второе уравнение формулы (4) на первое, мы получим $\tan \alpha$:
 
 $$
-\frac{\cos \delta \sin \alpha}{\cos \delta \cos \alpha} = \frac{\sin \alpha}{\cos \alpha} = \frac{\cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon}{\cos b \cos l} = \tan \alpha
+\frac{\cos \delta \sin \alpha}{\cos \delta \cos \alpha} = \frac{\sin \alpha}{\cos \alpha} = \frac{\cos b \sin l \cos \varepsilon + \sin b \sin \varepsilon}{\cos b \cos l} = \tan \alpha \qquad (6)
 $$
 
