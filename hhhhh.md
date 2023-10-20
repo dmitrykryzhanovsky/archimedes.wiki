@@ -14,7 +14,7 @@ x' = \cos \delta \cos \alpha \\
 y' = \cos \delta \sin \alpha \\
 z' = \sin \delta
 \end{array}
-$$
+\eqno(1)$$
 
 $$
 \begin{array}{c}
@@ -26,7 +26,7 @@ $$
 
 При повороте системы координат на угол $\varepsilon$ верны следующие соотношения:
 
-$${\eqno}
+$$
 \begin{array}{c}
 x' = x \\
 y' = y \cos \varepsilon + z \sin \varepsilon \\
