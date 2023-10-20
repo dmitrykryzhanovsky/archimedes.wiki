@@ -18,10 +18,8 @@ $$
 
 $$
 \begin{array}{c}
-x = \cos b \cos l 
-
-y = \cos b \sin l 
-
+x = \cos b \cos l \\
+y = \cos b \sin l \\
 z = \sin b
 \end{array}
 $$
