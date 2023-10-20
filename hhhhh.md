@@ -8,7 +8,7 @@
 
 Запишем формулы перехода между декартовыми координатами и полярными:
 
-$${eqnlabel|kkk}
+$$
 \begin{array}{c}
 x' = \cos \delta \cos \alpha \\
 y' = \cos \delta \sin \alpha \\
@@ -24,7 +24,15 @@ z = \sin b
 \end{array}
 $$
 
-При повороте системы координат на угол $\varepsilon$ верны следующие соотношения 
+При повороте системы координат на угол $\varepsilon$ верны следующие соотношения:
+
+$$
+\begin{array}{c}
+x' = x \\
+y' = y\cos \varepsilon + z\sin \varepsilon
+z' = -y\sin \varepsilon + z\cos \varepsilon
+\end{array}
+$$
 
 
 
