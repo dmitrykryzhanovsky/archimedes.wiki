@@ -26,7 +26,7 @@ $$
 
 При повороте системы координат на угол $\varepsilon$ верны следующие соотношения:
 
-$$\eqno
+$${\eqno}
 \begin{array}{c}
 x' = x \\
 y' = y \cos \varepsilon + z \sin \varepsilon \\
